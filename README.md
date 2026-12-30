@@ -2,7 +2,9 @@
 
 A desktop bookstore app in Java and JavaFX, with separate screens for the store owner and for customers. Customers earn points when they buy books and can spend them on later purchases.
 
-This was a group project for school, built in summer 2025 by:
+**Finished:** August 4, 2025
+
+This was a group project for school, built by:
 
 - Philo Maqar
 - Anil Ramnarine
